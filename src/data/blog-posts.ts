@@ -129,6 +129,17 @@ export const blogPosts: BlogPost[] = [
     tags: ["resolution", "1080p", "1440p", "4K", "CPU bottleneck", "GPU bottleneck", "gaming"],
     readingTime: "12 min read",
   },
+  {
+    slug: "pcie-gen3-vs-gen4-vs-gen5-gpu-bottleneck",
+    title:
+      "PCIe Gen 3 vs Gen 4 vs Gen 5: Does Your Slot Speed Actually Bottleneck Your GPU?",
+    description:
+      "Real-world benchmarks showing how much PCIe generation affects GPU performance in gaming — when the bandwidth matters, when it doesn't, and the hidden x8 mode trap most builders miss.",
+    publishedAt: "2026-12-10",
+    author: "PC Bottleneck Analyzer Team",
+    tags: ["PCIe", "GPU", "bottleneck", "motherboard", "PCIe 5.0", "gaming"],
+    readingTime: "11 min read",
+  },
 ];
 
 export function getAllPosts(): BlogPost[] {
