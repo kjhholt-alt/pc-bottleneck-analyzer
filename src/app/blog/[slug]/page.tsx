@@ -17,6 +17,7 @@ import { PsuBottleneckSignsFixes } from "./posts/psu-bottleneck-signs-fixes";
 import { MotherboardBottleneckSignsFixes } from "./posts/motherboard-bottleneck-signs-fixes";
 import { Resolution1080p1440p4kBottleneck } from "./posts/1080p-vs-1440p-vs-4k-bottleneck";
 import { PcieGen3VsGen4VsGen5GpuBottleneck } from "./posts/pcie-gen3-vs-gen4-vs-gen5-gpu-bottleneck";
+import { CpuCoresVsClockSpeedGaming } from "./posts/cpu-cores-vs-clock-speed-gaming";
 
 const POST_COMPONENTS: Record<string, React.ComponentType> = {
   "gpu-bottlenecking-cpu": GpuBottleneckingCpu,
@@ -31,6 +32,7 @@ const POST_COMPONENTS: Record<string, React.ComponentType> = {
   "motherboard-bottleneck-signs-fixes": MotherboardBottleneckSignsFixes,
   "1080p-vs-1440p-vs-4k-bottleneck": Resolution1080p1440p4kBottleneck,
   "pcie-gen3-vs-gen4-vs-gen5-gpu-bottleneck": PcieGen3VsGen4VsGen5GpuBottleneck,
+  "cpu-cores-vs-clock-speed-gaming": CpuCoresVsClockSpeedGaming,
 };
 
 export function generateStaticParams() {

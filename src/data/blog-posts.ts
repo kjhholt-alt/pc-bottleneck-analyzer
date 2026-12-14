@@ -140,6 +140,17 @@ export const blogPosts: BlogPost[] = [
     tags: ["PCIe", "GPU", "bottleneck", "motherboard", "PCIe 5.0", "gaming"],
     readingTime: "11 min read",
   },
+  {
+    slug: "cpu-cores-vs-clock-speed-gaming",
+    title:
+      "CPU Cores vs Clock Speed for Gaming: What Matters More in 2026",
+    description:
+      "The definitive guide to CPU cores vs clock speed for gaming — how many cores you actually need, when GHz matters more, real-world benchmarks, and the best gaming CPUs at every budget in 2026.",
+    publishedAt: "2026-12-14",
+    author: "PC Bottleneck Analyzer Team",
+    tags: ["CPU", "cores", "clock speed", "gaming CPU", "bottleneck", "gaming"],
+    readingTime: "11 min read",
+  },
 ];
 
 export function getAllPosts(): BlogPost[] {
