@@ -1,0 +1,273 @@
+---
+title: "Game Not Using Dedicated GPU? How to Force Games to Use Your Graphics Card Instead of Integrated Graphics (2026)"
+description: "If your game is running on integrated graphics instead of your dedicated NVIDIA or AMD GPU, here's how to fix it. Step-by-step guide to force games to use your graphics card in Windows 11, with fixes for laptops and desktops."
+publishedAt: "2026-12-21"
+author: "PC Bottleneck Analyzer Team"
+tags: ["dedicated GPU", "integrated graphics", "game not using GPU", "force GPU", "NVIDIA control panel", "AMD software", "gaming performance", "low FPS fix", "laptop gaming", "Windows 11 GPU settings"]
+readingTime: "11 min read"
+---
+
+# Game Not Using Dedicated GPU? How to Force Games to Use Your Graphics Card Instead of Integrated Graphics (2026)
+
+<AffiliateDisclosure />
+
+You just installed a game, hit play, and something is clearly wrong. The FPS counter reads 20 instead of 120. The settings auto-detected to "Low" even though you have a capable graphics card. You open Task Manager and see your dedicated GPU sitting at 0% while the integrated graphics processor is doing all the work.
+
+This is one of the most common — and most frustrating — PC gaming issues in 2026. Your expensive dedicated GPU is right there, installed and powered, but your games refuse to use it. Instead, they default to the weak integrated graphics built into your CPU, giving you a fraction of the performance you should be getting.
+
+The good news: this is almost always a software configuration issue, not a hardware problem. This guide walks through every cause and fix, from the most common to the most obscure, so you can get your games running on the right GPU in minutes.
+
+---
+
+## How to Tell If Your Game Is Using the Wrong GPU
+
+Before diving into fixes, confirm the problem. Here are the fastest ways to check which GPU your game is actually using:
+
+### Method 1: Task Manager (Windows 11)
+
+1. Press **Ctrl + Shift + Esc** to open Task Manager
+2. Click the **Performance** tab
+3. Look at the GPU panels on the left sidebar — you will see **GPU 0** and **GPU 1**
+4. Launch your game and check which GPU shows activity
+5. If **GPU 0** (usually integrated graphics) is at 50-100% and **GPU 1** (your dedicated card) is at 0-2%, the game is using the wrong GPU
+
+### Method 2: Windows Settings GPU Activity
+
+1. Right-click the **Start button** and select **Settings**
+2. Go to **System → Display → Graphics**
+3. Scroll down to see which GPU each app is assigned to
+
+### Method 3: In-Game Overlay
+
+Most games show the active GPU in their settings or video options menu. Look for a line that says "GPU" or "Adapter" — if it lists "Intel UHD Graphics," "Intel Arc Graphics," or "AMD Radeon Graphics" (the integrated variant) instead of your NVIDIA GeForce or AMD Radeon RX card, you have confirmed the problem.
+
+### Method 4: MSI Afterburner or HWiNFO
+
+If you have [MSI Afterburner](https://pcbottleneck.buildkit.store/blog/how-to-use-msi-afterburner-detect-bottleneck-guide-2026) set up with an in-game overlay, check the GPU usage and temperature readings. A dedicated GPU under load will show 60-100% usage and rising temperatures. If usage stays at 0% and temps stay at idle, the game is not using it.
+
+---
+
+## Why Games Default to Integrated Graphics
+
+Understanding the cause helps you pick the right fix:
+
+### 1. Windows Graphics Preference Is Set Wrong
+
+Windows 11 has a built-in GPU assignment system. By default, it tries to be "smart" about which apps use which GPU — running lightweight apps on integrated graphics to save power and reserving the dedicated GPU for demanding tasks. Sometimes it makes the wrong call, especially with newly installed games or launchers.
+
+### 2. NVIDIA or AMD Driver Settings Override
+
+Both NVIDIA and AMD have their own GPU preference settings that can override what Windows decides. If your driver's global setting is set to "Auto" or "Integrated Graphics," games may default to the wrong GPU.
+
+### 3. The Game Launches Through a Launcher
+
+This is a sneaky one. When you launch a game through Steam, Epic Games, or Battle.net, Windows sometimes assigns the GPU based on the launcher process, not the game process. The launcher runs on integrated graphics (correctly — it is a lightweight app), and the game inherits that assignment.
+
+### 4. Your Monitor Is Plugged Into the Motherboard
+
+On desktop PCs, this is the most common hardware cause. If your monitor's HDMI or DisplayPort cable is plugged into the ports on your motherboard instead of the ports on your graphics card, you are literally running everything through the integrated GPU. The dedicated card is not connected to your display at all.
+
+### 5. The Dedicated GPU Is Disabled in BIOS or Device Manager
+
+Your GPU might be installed physically but disabled at the software level. This can happen after BIOS updates, Windows updates, or if someone changed settings.
+
+### 6. Power Management Settings (Laptops)
+
+Laptops with switchable graphics (NVIDIA Optimus or AMD SmartShift) aggressively prefer integrated graphics to extend battery life. If your power plan is set to "Battery Saver" or "Balanced," the system may refuse to activate the dedicated GPU for certain games.
+
+### 7. Outdated or Corrupt GPU Drivers
+
+If your dedicated GPU's drivers are not installed correctly, Windows cannot assign games to it. This often happens after a fresh Windows install when only the basic Microsoft driver is loaded.
+
+---
+
+## How to Fix It: Step-by-Step
+
+Work through these fixes in order. Most people solve the problem within the first three steps.
+
+### Fix 1: Set the GPU Preference in Windows Settings (Most Common Fix)
+
+This is the fastest solution and works in most cases:
+
+1. Right-click the **desktop** and select **Display Settings**, or go to **Settings → System → Display**
+2. Scroll down and click **Graphics**
+3. Click **Browse** and navigate to your game's `.exe` file (check the game's install folder — for Steam games, look in `C:\Program Files\Steam\steamapps\common\[Game Name]`)
+4. Once added, click the game, then click **Options**
+5. Select **High Performance** — this forces Windows to use your dedicated GPU
+6. Click **Save** and relaunch the game
+
+**Pro tip:** If the game launches through a separate executable (like `game_launcher.exe` opening `game.exe`), add both executables to this list and set both to High Performance.
+
+### Fix 2: Set the Preferred GPU in NVIDIA Control Panel
+
+If you have an NVIDIA graphics card:
+
+1. Right-click the **desktop** and select **NVIDIA Control Panel** (or search for it in the Start menu)
+2. In the left panel, click **Manage 3D Settings**
+3. Click the **Program Settings** tab
+4. Click **Add** and find your game's executable
+5. Under **Select the preferred graphics processor for this program**, choose **High-performance NVIDIA processor**
+6. Click **Apply**
+
+To set this globally for all games:
+
+1. In Manage 3D Settings, stay on the **Global Settings** tab
+2. Set **Preferred graphics processor** to **High-performance NVIDIA processor**
+3. Click **Apply**
+
+### Fix 3: Set the Preferred GPU in AMD Software
+
+If you have an AMD dedicated GPU:
+
+1. Right-click the **desktop** and select **AMD Software: Adrenalin Edition**
+2. Click the **Gaming** tab
+3. Click the specific game (or add it manually)
+4. Find **Graphics** and set it to your dedicated AMD Radeon GPU
+5. If you do not see per-game settings, go to **Settings → Graphics** and set the global preference to **High Performance**
+
+### Fix 4: Check Your Monitor Cable (Desktops)
+
+This sounds basic, but it catches more people than you would expect:
+
+1. Look at the back of your PC
+2. Your monitor cable (HDMI, DisplayPort, or USB-C) should be plugged into your **graphics card**, not the motherboard
+3. The graphics card ports are usually lower on the back panel, in a horizontal orientation, next to where the card is seated in its PCIe slot
+4. The motherboard video ports are clustered near the top of the back panel, alongside USB and audio ports
+
+If your cable was in the motherboard port, move it to the graphics card and restart. This single change will fix everything instantly.
+
+**Note:** Some motherboards disable onboard video outputs automatically when a dedicated GPU is installed, which is actually helpful — it prevents this mistake. If both outputs work, consider disabling integrated graphics in BIOS to avoid confusion (see Fix 6).
+
+### Fix 5: Update or Reinstall GPU Drivers
+
+Outdated or corrupt drivers are a common culprit:
+
+1. Download the latest drivers from [NVIDIA's website](https://www.nvidia.com/download/index.aspx) or [AMD's website](https://www.amd.com/en/support)
+2. For the cleanest install, use [DDU (Display Driver Uninstaller)](https://pcbottleneck.buildkit.store/blog/clean-install-gpu-drivers-ddu-fix-fps-crashes-stuttering-2026) to completely remove old drivers first
+3. Boot into Safe Mode, run DDU, restart, then install fresh drivers
+
+If your dedicated GPU does not even appear in Device Manager, the drivers are definitely the issue — or the card is not being detected (see Fix 7).
+
+### Fix 6: Check BIOS Settings
+
+Your dedicated GPU might be disabled or deprioritized at the BIOS level:
+
+1. Restart your PC and enter BIOS (usually by pressing **Delete**, **F2**, or **F12** during boot — check your motherboard manual)
+2. Look for settings labeled **Primary Display Adapter**, **Init Display First**, **IGD Multi-Monitor**, or **Internal Graphics**
+3. Set the primary display adapter to **PCIe** or **PEG** (PCI Express Graphics)
+4. On laptops, look for **Switchable Graphics** or **dGPU Mode** — setting it to **dGPU Only** or **Discrete Graphics** forces all rendering through the dedicated GPU (at the cost of battery life)
+5. Save and exit BIOS
+
+For a full guide on optimizing BIOS settings, see our [Best BIOS Settings for Gaming](https://pcbottleneck.buildkit.store/blog/best-bios-settings-for-gaming-performance-optimization-guide-2026) guide.
+
+### Fix 7: Verify the GPU Is Properly Detected
+
+If none of the above works, make sure Windows can actually see your dedicated GPU:
+
+1. Press **Windows + X** and select **Device Manager**
+2. Expand **Display adapters**
+3. You should see both your integrated graphics (e.g., "Intel UHD Graphics 770") and your dedicated GPU (e.g., "NVIDIA GeForce RTX 5070")
+4. If the dedicated GPU shows a yellow warning triangle, right-click it and select **Update driver** or **Enable device**
+5. If the dedicated GPU is completely missing from the list, it may not be seated properly in the PCIe slot or may not have its power cables connected
+
+**For desktops:** Power off, unplug, open the case, and reseat the GPU. Make sure the PCIe power cables from your PSU are firmly connected. If your GPU requires 8-pin or 12-pin power connectors, every connector must be plugged in — a card with missing power cables will either not work at all or run in a severely limited mode.
+
+**For laptops:** If the dedicated GPU is missing from Device Manager, this may indicate a hardware failure or a BIOS-level disable. Try updating your BIOS to the latest version from the manufacturer's website, or contact their support.
+
+### Fix 8: Disable Integrated Graphics Entirely (Nuclear Option)
+
+If you are on a desktop PC and never need integrated graphics, you can disable it completely:
+
+1. Enter BIOS and find the **Integrated Graphics** or **IGD** setting
+2. Set it to **Disabled**
+3. Save and restart
+
+This forces every application and game to use the dedicated GPU. The downside is you lose the integrated GPU as a backup if your dedicated card fails, and you cannot use Quick Sync for video encoding.
+
+On laptops, disabling integrated graphics is generally not recommended — NVIDIA Optimus and AMD SmartShift use the iGPU to save battery when the dGPU is not needed, and some laptops will not output video at all with the iGPU disabled.
+
+---
+
+## Laptop-Specific Fixes
+
+Laptops with switchable graphics (most gaming laptops) have extra layers of GPU switching that can cause this issue:
+
+### Switch to High Performance Power Plan
+
+1. Click the **battery icon** in the taskbar
+2. Move the slider to **Best Performance**
+3. Or go to **Settings → System → Power & Battery** and set **Power Mode** to **Best Performance**
+4. When plugged in, the dedicated GPU should activate automatically for demanding applications
+
+### Use NVIDIA Optimus or AMD SmartShift Settings
+
+**NVIDIA laptops:** Open NVIDIA Control Panel and check the **PhysX Configuration** page. If it shows the integrated GPU as the PhysX processor, change it to your dedicated NVIDIA GPU or set it to Auto.
+
+**AMD laptops:** Open AMD Software and check if **AMD SmartShift** is set too aggressively toward the integrated GPU. Increasing the bias toward the dGPU will fix the issue.
+
+### Check the MUX Switch (If Available)
+
+Many 2025-2026 gaming laptops include a MUX switch — a hardware-level toggle that bypasses the iGPU entirely and connects the display directly to the dGPU. This eliminates the switchable graphics overhead entirely.
+
+Look for it in:
+- Your laptop manufacturer's software (Armoury Crate for ASUS, Vantage for Lenovo, Alienware Command Center for Dell)
+- BIOS settings under "Display" or "GPU Mode"
+
+Enabling the MUX switch (often called "Discrete GPU Mode" or "dGPU Direct") gives you a direct GPU-to-display connection, which fixes the wrong-GPU problem and also eliminates the small performance penalty that Optimus introduces (typically 5-10% less FPS).
+
+---
+
+## How to Prevent This From Happening Again
+
+Once you have fixed the issue, take these steps to make sure it stays fixed:
+
+1. **Set the Windows default to High Performance:** In **Settings → System → Display → Graphics → Default Graphics Settings**, toggle on **Hardware-accelerated GPU scheduling** and set the default to your dedicated GPU
+
+2. **Keep GPU drivers updated:** Use GeForce Experience or AMD Software to auto-update drivers. Fresh drivers maintain correct GPU assignments
+
+3. **After Windows updates, check your GPU assignment:** Major Windows updates occasionally reset graphics preferences. After any feature update, verify that your games are still assigned to the correct GPU
+
+4. **For desktops, disable iGPU in BIOS if you do not need it:** This eliminates the possibility of Windows choosing the wrong GPU entirely
+
+5. **Use our [PC Bottleneck Analyzer](https://pcbottleneck.buildkit.store) to verify performance:** Run a scan after making changes to confirm your dedicated GPU is active and performing at the expected level
+
+---
+
+## What If Your Dedicated GPU Still Is Not Being Used?
+
+If you have tried everything above and your dedicated GPU still will not activate for games, the issue may be hardware-related:
+
+- **PCIe slot failure:** Try moving the GPU to a different PCIe x16 slot if your motherboard has one
+- **Insufficient PSU wattage:** If your power supply cannot deliver enough power, the GPU may fail to initialize properly. Check our [PSU bottleneck guide](https://pcbottleneck.buildkit.store/blog/can-your-psu-bottleneck-gpu-power-supply-wattage-guide-2026)
+- **GPU hardware failure:** If the card is not detected at all and reseating did not help, test it in another system. See our guide on [signs your GPU is dying](https://pcbottleneck.buildkit.store/blog/how-to-tell-if-graphics-card-dying-gpu-failure-signs-2026)
+- **Incompatible BIOS version:** Some motherboards need a BIOS update to support newer GPUs. Check your motherboard manufacturer's website for the latest BIOS and compatibility list
+
+---
+
+## FAQ
+
+### Does using integrated graphics damage my dedicated GPU?
+
+No. If your game runs on integrated graphics, the dedicated GPU simply sits idle. It is not being damaged — it is just not being used. The only "damage" is to your gaming experience.
+
+### Can I use both GPUs at the same time?
+
+Not for the same game. A single game can only render on one GPU. However, you can use the integrated GPU for non-gaming tasks (web browsing, video playback) while the dedicated GPU handles your game, which is exactly how NVIDIA Optimus works on laptops.
+
+### Does this affect performance even if both GPUs are "working"?
+
+Yes. Integrated graphics in modern CPUs (Intel UHD 770, AMD Radeon 780M) offer roughly 10-25% of the performance of a mid-range dedicated GPU. If a game is running on your iGPU instead of your RTX 5070 or RX 9070, you are losing 75-90% of your potential performance. The difference is not subtle — it is the difference between unplayable and smooth.
+
+### I have a laptop and the game says it is using the NVIDIA GPU but FPS is still low. What gives?
+
+On Optimus laptops, even when the dGPU renders the frames, those frames are routed back through the iGPU to reach the display. This adds a small overhead (5-10% FPS loss compared to a MUX-switched direct connection). If your laptop has a MUX switch, enable it. If FPS is still low beyond this overhead, the bottleneck may be elsewhere — check our [laptop optimization guide](https://pcbottleneck.buildkit.store/blog/how-to-optimize-gaming-laptop-for-max-fps-fix-throttling-bottlenecks-2026).
+
+---
+
+## Wrapping Up
+
+A game running on integrated graphics instead of your dedicated GPU is one of the most common performance problems in PC gaming — and one of the easiest to fix. In most cases, setting the Windows graphics preference to "High Performance" or adjusting your NVIDIA/AMD driver settings solves it immediately.
+
+The key diagnostic: open Task Manager, check which GPU is under load while gaming, and if it is the wrong one, work through the fixes above. Desktop users should always double-check their monitor cable is connected to the graphics card, not the motherboard.
+
+If you want to verify your GPU is performing at its full potential after making these changes, run a free scan with [PC Bottleneck Analyzer](https://pcbottleneck.buildkit.store) — it checks your GPU utilization, identifies any remaining bottlenecks, and tells you exactly what is holding your system back.
