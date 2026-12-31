@@ -1,206 +1,206 @@
 ---
 title: "Is My GPU Bottlenecking My CPU? Find Out Now"
-description: "Is your GPU bottlenecking your CPU? Learn how to diagnose it, what the symptoms look like, and exactly how to fix it in 2026."
-publishedAt: "2026-12-29"
+description: "Is your GPU bottlenecking your CPU? Learn how to diagnose it, what it means for gaming, and the best upgrades to fix it in 2026."
+publishedAt: "2026-12-31"
 author: "PC Bottleneck Analyzer Team"
-tags: ["gpu bottleneck", "cpu bottleneck", "pc performance", "gaming pc", "pc upgrades 2026"]
+tags: ["GPU bottleneck", "CPU bottleneck", "PC performance", "PC building", "gaming PC upgrades", "bottleneck checker"]
 readingTime: "8 min read"
 ---
 
-# Is My GPU Bottlenecking My CPU? Here's How to Find Out (and Fix It)
+# Is My GPU Bottlenecking My CPU? Here's How to Actually Find Out
 
-You're mid-game, frames are tanking, and you just dropped serious cash on a new GPU. Something feels off — but is it your graphics card holding your processor back, or is it the other way around? If you've been Googling **"is my GPU bottlenecking my CPU,"** you're in the right place.
+You're mid-game, frames are dropping, and something feels *off*. You've probably Googled "is my GPU bottlenecking my CPU" at least once — and landed in a Reddit thread full of conflicting answers. We've been there too.
 
-This guide breaks down exactly what a GPU bottleneck is, how to diagnose one in real time, and — most importantly — what to do about it.
+The good news: bottlenecking is not some mysterious curse. It's a diagnosable, fixable hardware imbalance — and in this guide, we're going to walk you through exactly what it means, how to detect it, and what to do about it.
 
 ---
 
 ## TL;DR — Key Takeaways
 
 - A **GPU bottleneck** means your graphics card is the limiting factor in your system's performance.
-- It's actually **normal and desirable** at high resolutions (1440p, 4K) — your GPU *should* be working harder than your CPU.
-- A **CPU bottleneck** (not GPU) is what most gamers actually want to avoid.
-- Use free tools like **Task Manager, MSI Afterburner, or our [PC Bottleneck Analyzer](/)** to diagnose your system in minutes.
-- Fixes range from resolution bumps to full hardware upgrades — we cover all of them below.
+- It's actually **normal and desirable** in gaming — you *want* your GPU at 100% usage.
+- A **CPU bottleneck** (not a GPU one) is what causes stutters, low 1% lows, and wasted GPU potential.
+- You can diagnose your bottleneck in minutes using real-time monitoring tools — or our free analyzer below.
+- The fix depends on your resolution, games, and budget.
 
 ---
 
 ## What Does "GPU Bottlenecking CPU" Actually Mean?
 
-Let's clear up a massive misconception first. When people ask "is my GPU bottlenecking my CPU," they usually mean one of two things:
+Let's clear up the biggest misconception first. When people ask "is my GPU bottlenecking my CPU," they're often describing two *very different* scenarios — and mixing them up leads to bad upgrade decisions.
 
-1. **Their GPU is the system bottleneck** — it's the slowest component, so the CPU is waiting on it.
-2. **Their GPU is somehow holding the CPU back** — a less common but real scenario with mismatched hardware.
+**Scenario A — GPU Bottleneck (Good in Gaming):**
+Your GPU is running at 95–100% utilization while your CPU sits at 50–70%. Your GPU is the limiting factor. For gaming, this is *ideal* — it means your CPU is powerful enough to keep up and your GPU is being fully utilized.
 
-In gaming, the GPU bottleneck (scenario 1) is almost always what's happening. Your CPU is sending draw calls and game logic faster than your GPU can render frames. The result? Your GPU usage sits at 95–100%, your CPU usage looks relatively low, and you're leaving performance on the table.
+**Scenario B — CPU Bottleneck (The Problem):**
+Your GPU is sitting at 60–70% utilization while your CPU is pegged at 95–100%. Your CPU can't feed frames fast enough to keep the GPU busy. This causes low frame rates, stutters, and poor 1% lows — even if you have a beefy graphics card.
 
-This is *completely normal* at 1440p and 4K — and actually what you *want* to see. It means your CPU isn't the weak link.
-
-The more painful scenario is a **CPU bottleneck**: your GPU is idle, waiting for the CPU to feed it data. That's when you'll see GPU usage stuck at 60–70% while your CPU cores are maxed out. You're paying for GPU horsepower you're not using.
-
----
-
-## Signs Your GPU Is Bottlenecking Your CPU (or Vice Versa)
-
-### GPU Bottleneck Symptoms
-- GPU usage is consistently **90–100%** during gaming
-- CPU usage is relatively low (40–70%) across all cores
-- Lowering graphical settings gives you a noticeable FPS boost
-- Happens most at **high resolutions** (1440p+) and with demanding visual settings
-- Frame times are consistent — no stuttering, just a hard FPS ceiling
-
-### CPU Bottleneck Symptoms
-- GPU usage is **stuck below 80%** even at max settings
-- One or two CPU cores are **pinned at 100%**
-- **Stuttering and frame time spikes** even when average FPS looks acceptable
-- More noticeable at **1080p** where the CPU does more relative work
-- Dropping to lower resolutions barely helps your FPS
-
-If you're seeing that second list, check out our deep dive: [Is Your GPU Bottlenecking Your CPU?](/blog/gpu-bottlenecking-cpu) — it covers the CPU-side of this equation in detail.
+The term "GPU bottlenecking your CPU" is technically a CPU bottleneck — your GPU is so weak that your CPU is left waiting. This is less common in gaming but can happen in workloads like video editing, 3D rendering, or streaming.
 
 ---
 
-## How to Check If Your GPU Is Bottlenecking Your CPU Right Now
+## How to Check If Your GPU Is Bottlenecking Your CPU (Step by Step)
 
-You don't need to guess. Here are three free ways to get real data.
+### Step 1: Monitor GPU and CPU Usage in Real Time
 
-### Method 1: Windows Task Manager (Quick & Dirty)
+The fastest way to diagnose a bottleneck is to watch your utilization numbers while gaming. Use one of these tools:
 
-Hit **Ctrl + Shift + Esc**, go to the Performance tab, and open GPU and CPU side by side while gaming (use windowed mode or a second monitor).
+- **MSI Afterburner + RivaTuner Statistics Server** — the gold standard. Free, lightweight, displays an on-screen overlay with GPU %, CPU %, VRAM, and frame times.
+- **HWiNFO64** — more detailed, great for logging sessions.
+- **Task Manager** — works in a pinch but lacks per-core CPU data.
 
-- **GPU at 95–100%, CPU at 50–70%** → GPU bottleneck (healthy for high-res gaming)
-- **GPU at 60–70%, CPU at 90–100%** → CPU bottleneck (time to upgrade or optimize)
+Fire up a demanding game, play for 10–15 minutes in a typical scenario, and watch those numbers.
 
-It's not perfect — Task Manager doesn't show per-core loads well — but it's instant.
+### Step 2: Interpret the Numbers
 
-### Method 2: MSI Afterburner + RivaTuner (Best Free Option)
+| GPU Usage | CPU Usage | Verdict |
+|-----------|-----------|---------|
+| 95–100% | 50–80% | ✅ GPU bottleneck — healthy gaming state |
+| 60–80% | 95–100% | ⚠️ CPU bottleneck — upgrade or overclock CPU |
+| 60–80% | 60–80% | 🤔 Something else — check drivers, thermals, RAM speed |
+| 95–100% | 95–100% | 🔥 Both maxed — seriously demanding workload |
 
-<AffiliateLink name="MSI Afterburner" /> is free and shows a real-time overlay of GPU usage, CPU usage per core, VRAM usage, temps, and frame times — all while you're in-game.
+If your GPU is under 80% and your CPU is under 80%, something else is likely throttling performance — thermal throttling, slow RAM, or driver issues.
 
-Set it up once, run a gaming session, and you'll know exactly what's happening. If your GPU usage graph looks like a flat line at 99% and your CPU cores are chilling, you've confirmed a GPU bottleneck.
+### Step 3: Check Your Frame Times, Not Just FPS
 
-### Method 3: Our Free PC Bottleneck Analyzer
+Average FPS can be misleading. A game averaging 90 FPS with 1% lows of 40 FPS feels absolutely terrible. Frame time graphs in MSI Afterburner reveal the spikes that raw FPS hides.
 
-The fastest option? Just use our **[free PC Bottleneck Analyzer](/)**. Enter your CPU and GPU, and we score your system out of 100, flagging exactly where the bottleneck is and what upgrade will give you the best return.
+Consistent, flat frame times = smooth gameplay. Spiky frame times = bottleneck or stutter — often CPU-related.
 
-It's what r/buildapc members have been sharing as a quick sanity check before pulling the trigger on new hardware.
+### Step 4: Use Our Free PC Bottleneck Analyzer
 
----
+If you want a faster answer without manually interpreting utilization graphs, use the **[pcbottleneck.buildkit.store](https://pcbottleneck.buildkit.store)** free tool. Enter your CPU, GPU, RAM, and resolution, and it scores your system out of 100 — identifying exactly where your bottleneck lives and what upgrade will have the biggest impact.
 
-## Is a GPU Bottleneck Actually Bad?
-
-Here's the honest answer: **no, not usually.**
-
-A GPU bottleneck means your graphics card is the hardest-working component — which is exactly what you want in a gaming PC. If you're playing at 1440p ultra settings and your <AffiliateLink name="RTX 4070 Ti Super" /> is at 98% load while your <AffiliateLink name="Ryzen 7 9800X3D" /> is cruising at 55%, that's a well-matched system doing exactly what it should.
-
-The only time a GPU bottleneck becomes a *problem* is when:
-
-1. **The imbalance is extreme** — like pairing an <AffiliateLink name="RTX 5090" /> with an aging quad-core CPU from 2016.
-2. **You're seeing inconsistent frame times** — a sign the GPU is memory or bandwidth-starved, not just busy.
-3. **You want higher refresh rates** — a 165Hz monitor at 1080p needs both components firing well.
-
-The real villain in most gaming systems is an unnecessary **CPU bottleneck** — wasted GPU cycles you paid for and aren't using.
+It takes about 60 seconds and has helped thousands of builders on r/buildapc stop wasting money on the wrong component.
 
 ---
 
-## Common GPU + CPU Pairings: Are They Balanced?
+## Is My GPU Bottlenecking My CPU? Common Culprits in 2026
 
-Here's a quick breakdown of popular combos and whether the GPU or CPU is the likely bottleneck in 2026:
+### Older GPUs Paired With Modern CPUs
 
-### Budget Builds (1080p Gaming)
-- <AffiliateLink name="RX 7800 XT" /> + <AffiliateLink name="i5-14600K" /> → **Well balanced at 1080p**, slight GPU bottleneck at 1440p (that's fine)
-- <AffiliateLink name="RTX 4060 Ti" /> + Ryzen 5 5600 → **Slight CPU bottleneck** in CPU-heavy titles, GPU idles in open-world games
+If you're rocking an <AffiliateLink name="RTX 3060" /> or <AffiliateLink name="RX 6700 XT" /> alongside a modern <AffiliateLink name="Intel Core i7-14700K" /> or <AffiliateLink name="AMD Ryzen 7 9800X3D" />, your GPU is almost certainly the bottleneck — especially at 1080p or 1440p in demanding titles.
 
-### Mid-Range Builds (1440p Gaming)
-- <AffiliateLink name="RTX 4070 Ti Super" /> + <AffiliateLink name="i7-14700K" /> → **Excellent balance at 1440p**, GPU leads at 4K
-- <AffiliateLink name="RX 9070 XT" /> + Ryzen 7 7700X → **Very well matched**, GPU bottleneck at 4K is healthy
+This is a *good* problem to have. Your CPU has headroom, and upgrading your GPU will give you a significant, immediate performance boost.
 
-### High-End Builds (4K / High Refresh)
-- <AffiliateLink name="RTX 5080" /> + <AffiliateLink name="Ryzen 9 9950X3D" /> → **GPU bottleneck at 4K max**, as intended
-- <AffiliateLink name="RTX 5090" /> + Core Ultra 9 285K → **Borderline CPU bottleneck** in some DX12 titles at 1080p — this is where you *must* run 4K
+### Weak CPUs Paired With High-End GPUs
 
-For more pairing advice, see our guide on [Best Upgrades for Common PC Bottlenecks in 2026](/blog/best-upgrades-pc-bottlenecks-2026).
+This is where real pain lives. Pairing an <AffiliateLink name="RTX 5080" /> or <AffiliateLink name="RX 9070 XT" /> with an older quad-core or six-core CPU (think i5-8600K, Ryzen 5 2600) is a recipe for a CPU bottleneck.
 
----
+Your GPU will be starved for work, utilization will be low, and you'll wonder why your $700+ card isn't performing. We see this question on r/pcgaming constantly.
 
-## How to Fix a GPU Bottleneck (If It's Actually a Problem)
+### Resolution Changes Everything
 
-If your GPU bottleneck is severe and causing performance issues, here are the fixes — from free to full upgrade.
+This is the most underrated factor in the bottleneck conversation.
 
-### Fix 1: Increase Your Resolution or Enable Ray Tracing
+- **1080p** = CPU-heavy. More frames per second means the CPU has to generate more draw calls per second. CPU bottlenecks are common here, even with mid-range GPUs.
+- **1440p** = The sweet spot. GPU and CPU workloads are more balanced.
+- **4K** = Almost always GPU-limited. Your CPU barely breaks a sweat at 4K because the GPU is doing so much heavy lifting per frame.
 
-If your GPU is maxed out and your CPU is bored, give the GPU *more* work. Bump from 1080p to 1440p, enable ray tracing, or crank up shadow quality. This balances the load without spending a cent.
-
-### Fix 2: Enable DLSS, FSR, or XeSS
-
-<AffiliateLink name="NVIDIA DLSS 4" /> (on RTX 40/50 series) and AMD FSR 4 let your GPU render at a lower internal resolution and upscale it. This can recover 30–50% GPU headroom in one click — meaning your CPU and GPU stay more balanced.
-
-### Fix 3: Upgrade Your GPU
-
-If your GPU is genuinely underpowered for your target resolution, it's upgrade time. Here's what we recommend in 2026:
-
-- **1080p 144Hz:** <AffiliateLink name="RTX 4060 Ti" /> (~$299) or <AffiliateLink name="RX 7800 XT" /> (~$349) — both excellent
-- **1440p 144Hz:** <AffiliateLink name="RTX 4070 Ti Super" /> (~$599) or <AffiliateLink name="RX 9070 XT" /> (~$549) — the sweet spot
-- **4K 60–120Hz:** <AffiliateLink name="RTX 5080" /> (~$999) is the best value at true 4K in 2026
-- **4K 144Hz / No Compromises:** <AffiliateLink name="RTX 5090" /> (~$1,999) — if you have to ask, you know
-
-### Fix 4: Upgrade Your CPU (If It's the Real Bottleneck)
-
-If your GPU isn't hitting 90%+ under load, your problem isn't a GPU bottleneck — it's a CPU bottleneck. The best gaming CPUs right now are:
-
-- <AffiliateLink name="Ryzen 7 9800X3D" /> — the undisputed gaming king in 2026, ~$449
-- <AffiliateLink name="i5-14600K" /> — incredible price-to-performance for 1080p/1440p, ~$229
-- <AffiliateLink name="Ryzen 9 9950X3D" /> — for creators who also game hard, ~$699
-
-### Fix 5: Check Your RAM
-
-Underclocked or single-channel RAM is a hidden CPU bottleneck. Make sure you're running **DDR5-6000 in dual channel** on AM5 platforms (Ryzen 7000/9000 series), or **DDR4-3600 CL16** on older AM4 or Intel 12th/13th/14th gen builds. This is a free fix if you have XMP/EXPO disabled.
+If you're gaming at 1080p and hitting a CPU bottleneck, simply bumping to 1440p can dramatically shift the load onto your GPU — without buying anything new.
 
 ---
 
-## Does Resolution Affect GPU Bottlenecking?
+## What Resolution Are You Gaming At? Our GPU Recommendations for 2026
 
-Massively — and this is the key insight most guides skip.
+### Best GPUs for 1080p Gaming (Balanced Builds)
 
-At **1080p**, the CPU does proportionally more work because the GPU has fewer pixels to process. That's why a CPU bottleneck shows up most at 1080p, and why dropping to 720p almost never helps FPS if you're CPU-bound.
+At 1080p, you don't need a monster GPU — but you do need a strong CPU to avoid bottlenecks. These cards hit the sweet spot:
 
-At **4K**, the GPU is processing 4x the pixels vs. 1080p. This almost always creates a GPU bottleneck regardless of CPU quality. Even a <AffiliateLink name="Ryzen 9 9950X3D" /> won't remove a GPU bottleneck at 4K max settings.
+- <AffiliateLink name="RTX 5060" /> — NVIDIA's latest 1080p champion, excellent price/performance.
+- <AffiliateLink name="RTX 4060 Ti" /> — still a great value if you find it on sale.
+- <AffiliateLink name="RX 9070" /> — AMD's strong contender, great rasterization for the price.
 
-**The rule of thumb:**
-- 1080p competitive gaming → CPU matters more, aim for <10% CPU bottleneck
-- 1440p balanced gaming → both matter equally, GPU bottleneck of 15–25% is fine
-- 4K cinematic gaming → GPU is king, CPU bottleneck is rare
+Pair any of these with a <AffiliateLink name="AMD Ryzen 5 9600X" /> or <AffiliateLink name="Intel Core i5-14600K" /> and you've got a balanced 1080p rig.
+
+### Best GPUs for 1440p Gaming
+
+1440p is where most enthusiast builds live in 2026. You'll want:
+
+- <AffiliateLink name="RTX 5070" /> — solid 1440p performance with DLSS 4 and Frame Generation.
+- <AffiliateLink name="RTX 5070 Ti" /> — if you're chasing high refresh rates (165Hz+).
+- <AffiliateLink name="RX 9070 XT" /> — AMD's best value at 1440p, strong competition for the 5070.
+
+For CPU pairing, the <AffiliateLink name="AMD Ryzen 7 9800X3D" /> is the king of gaming CPUs right now. Its 3D V-Cache architecture crushes CPU bottlenecks in virtually every title.
+
+### Best GPUs for 4K Gaming
+
+At 4K, you'll almost always be GPU-bottlenecked — which is fine. Almost any modern CPU can keep up here:
+
+- <AffiliateLink name="RTX 5080" /> — exceptional 4K performance, the smart flagship pick.
+- <AffiliateLink name="RTX 5090" /> — if budget is no object and you want the absolute best.
+- <AffiliateLink name="RTX 4070 Ti Super" /> — previous gen, still capable at 4K on medium-high settings for a lower price.
+
+---
+
+## How to Fix a CPU Bottleneck (If That's Your Problem)
+
+If your diagnosis shows a CPU bottleneck — GPU underutilized, CPU maxed — here are your options in order of cost:
+
+### 1. Optimize In-Game Settings First (Free)
+Raise your resolution or add graphical effects that shift load to the GPU. Enable ray tracing if your GPU supports it. These moves GPU-bound without spending a cent.
+
+### 2. Enable XMP/EXPO on Your RAM (Free)
+Running DDR5 or DDR4 at base JEDEC speeds instead of rated speeds is surprisingly common and kills CPU performance. Jump into your BIOS and enable XMP (Intel) or EXPO (AMD). This can net 10–15% more gaming performance for free.
+
+### 3. Overclock Your CPU (Free-ish)
+If you have a K-series Intel chip or an unlocked AMD CPU, a moderate overclock can reduce CPU bottlenecks meaningfully. The <AffiliateLink name="Intel Core i7-14700K" /> overclocks well, and AMD's X3D chips auto-boost effectively.
+
+### 4. Upgrade Your CPU
+If you're on an older platform (Intel 10th/11th gen, AMD Zen 2), it may be time for a new CPU — or even a full platform upgrade. The <AffiliateLink name="AMD Ryzen 9 9950X3D" /> is the ultimate gaming and productivity CPU, while the <AffiliateLink name="AMD Ryzen 7 9800X3D" /> offers incredible gaming performance at a more sane price.
+
+For Intel fans, the <AffiliateLink name="Intel Core Ultra 9 285K" /> (Arrow Lake) is a strong all-rounder for heavily threaded workloads.
+
+---
+
+## Signs Your System Has a Bottleneck (Quick Checklist)
+
+Run through this list honestly:
+
+- [ ] GPU usage is consistently below 80% in demanding games
+- [ ] CPU usage is consistently above 90% while GPU is idle
+- [ ] FPS is lower than expected for your GPU tier
+- [ ] 1% lows are dramatically lower than your average FPS
+- [ ] Frame time graph looks like a seismometer reading
+- [ ] Performance is significantly worse at lower resolutions
+- [ ] The game stutters on CPU-heavy scenes (lots of NPCs, open worlds)
+
+If you're checking 3 or more of those boxes, you have a diagnosable bottleneck. Run our analyzer to pinpoint it.
+
+For a deeper dive into specific GPU-CPU pairing scenarios, check out our post on [Is Your GPU Bottlenecking Your CPU?](/blog/gpu-bottlenecking-cpu) and our rundown of the [Best Upgrades for Common PC Bottlenecks in 2026](/blog/best-upgrades-pc-bottlenecks-2026).
 
 ---
 
 ## FAQ: Is My GPU Bottlenecking My CPU?
 
-### How do I know if my GPU is bottlenecking my CPU?
-Open MSI Afterburner in-game and check GPU vs. CPU usage. If your GPU is at 90–100% and CPU is below 70%, your GPU is the bottleneck — which is normal and healthy in most scenarios. If your GPU is below 80% and your CPU cores are maxed, that's a CPU bottleneck and the more problematic scenario.
+### Is a GPU bottleneck bad?
+In gaming, no — it's actually the ideal state. A GPU bottleneck means your graphics card is working at full capacity while your CPU has headroom to spare. You're getting the most out of your GPU. The problematic scenario is a **CPU bottleneck**, where your processor can't keep up with your GPU.
 
-### Is 100% GPU usage bad?
-No — 100% GPU usage during gaming is **ideal**. It means you're getting every frame your hardware can deliver. It only becomes a concern if it's paired with overheating (above 85°C) or if the GPU is throttling due to power limits.
+### What percentage GPU usage is considered a bottleneck?
+If your GPU is below 80% utilization during a demanding game, something is holding it back — likely your CPU, RAM speeds, or thermal throttling. Healthy gaming GPU usage is 95–100%.
 
-### What percentage of GPU usage is a bottleneck?
-If your GPU is below **80% usage** during GPU-intensive games at high settings, your CPU is likely the bottleneck. Aim for 90–99% GPU usage for a well-matched system.
+### Can RAM cause a GPU bottleneck?
+Yes, absolutely. Slow RAM or running RAM in single-channel mode can create a CPU bottleneck, which indirectly starves your GPU. Always run DDR5 in dual-channel and enable XMP/EXPO profiles in your BIOS.
 
-### Can mismatched RAM cause a GPU bottleneck?
-Indirectly, yes. Running RAM in single-channel mode or at stock speeds (e.g., 2133MHz on a Ryzen system) starves the CPU of memory bandwidth, which can limit how fast it feeds data to the GPU — causing artificially low GPU usage that looks like a GPU bottleneck but is actually a memory bandwidth bottleneck.
+### Does a GPU bottleneck lower FPS?
+If your GPU is the bottleneck (100% usage), your FPS is capped by your GPU's rendering speed — which is normal. If your *CPU* is the bottleneck and your GPU is underutilized, your FPS will be artificially lower than your GPU is capable of delivering.
 
-### Does a GPU bottleneck cause stuttering?
-A pure GPU bottleneck (high GPU usage, low CPU usage) typically causes a **hard FPS ceiling** but *not* stuttering. Stuttering is usually a sign of a CPU bottleneck, driver issue, VRAM overflow, or background process interference.
+### How do I fix a GPU bottleneck?
+If you want more FPS and your GPU is at 100%, the only real fix is to upgrade to a faster GPU. Alternatively, lowering graphical settings will reduce GPU load and push the bottleneck toward the CPU — but that defeats the purpose of having a good GPU.
 
 ---
 
-## Wrapping Up: Stop Guessing, Start Measuring
+## Run Our Free Bottleneck Analyzer — Right Now
 
-The question **"is my GPU bottlenecking my CPU"** has a real, data-driven answer — and you don't need to pay for any software to find it.
+Stop guessing. Our free tool at **[pcbottleneck.buildkit.store](https://pcbottleneck.buildkit.store)** takes your exact hardware specs, scores your system out of 100, and tells you:
 
-Use MSI Afterburner for in-game monitoring, check your GPU and CPU usage side by side, and remember: a GPU bottleneck at high resolutions is *a feature, not a bug*. It means your CPU is well ahead of the demand curve.
+- Which component is your bottleneck
+- How severe the bottleneck is at your resolution
+- The single best upgrade that will improve your score the most
+- Whether that upgrade is worth the cost
 
-If you want the fastest answer without any setup, run your system through our **[free PC Bottleneck Analyzer](/)** right now. It'll score your CPU/GPU pairing out of 100, explain exactly where your system is leaving performance behind, and recommend the upgrade with the highest impact per dollar.
+It's completely free, takes 60 seconds, and has helped thousands of PC builders make smarter upgrade decisions. Want to know more about how it was built? Read [I Built a Free PC Bottleneck Analyzer](/blog/i-built-a-free-pc-bottleneck-analyzer) for the full story.
 
-You can also read how we built it here: [I Built a Free PC Bottleneck Analyzer](/blog/i-built-a-free-pc-bottleneck-analyzer).
-
-No guesswork. No wasted upgrades. Just better frames. 🎮
+Your next upgrade should be informed, not impulsive. Run the scan, see the score, and spend your money on the component that actually matters. 🚀
 
